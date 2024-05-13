@@ -20,10 +20,8 @@
 </ul>
 
 
-<h2>📚 회고</h2>
+<h2><a href="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/_new?wiki%5Bname%5D=_Sidebar">📚 회고</a></h2>
 
-<ul>
-  <li><a href="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/_new?wiki%5Bname%5D=_Sidebar">중간회고</a></li>
-</ul>
+
 
 <h2><a href="🗂️프로젝트 주요 기능 정리">🗂️프로젝트 주요 기능 정리</a></h2>
