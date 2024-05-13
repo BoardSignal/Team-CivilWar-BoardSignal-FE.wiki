@@ -3,9 +3,10 @@
   <h2>🎲 Board Signal - Frontend 🎲</h2>
   보드게임을 같이 할 사람이 필요하거나 새로운 사람들과 하고 싶은 보드게임 유저들을 위한 </br>
   <b>보드게임 유저 매칭 서비스</b>
-    </br>
-    </br>
-    <img src="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/blob/main/public/logo.png?raw=true">
+   <br />
+
+  
+<img src="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/blob/main/public/logo.png?raw=true">
 <br />
 
  <p> 
