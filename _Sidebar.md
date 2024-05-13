@@ -1,4 +1,4 @@
-<h1><a href="[/prgrms-fe-devcourse/FEDC5_NodakNodak_Noah/wiki/](https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/%F0%9F%8E%B2-%08Board-Signal-%F0%9F%8E%B2)">🎲 Board Signal 🎲</a></h1>
+<h1><a href="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/%F0%9F%8E%B2-%08Board-Signal-%F0%9F%8E%B2">🎲 Board Signal 🎲</a></h1>
 
 <ul>
   <li><a href="시빌워 FE 소개">팀 소개</a></li>
