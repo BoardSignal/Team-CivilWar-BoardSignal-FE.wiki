@@ -20,7 +20,7 @@
 </ul>
 
 
-<h2><a href="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/_new?wiki%5Bname%5D=_Sidebar">📚 회고</a></h2>
+<h2><a href="https://www.figma.com/file/3f6fSY0FLufUAJPbyjEuu2/KPT-%EB%AA%A8%EC%9D%8C?type=whiteboard&t=7oiymfdH3VTnpK3F-0">📚 회고</a></h2>
 
 
 
