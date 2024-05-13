@@ -25,3 +25,5 @@
 
 
 <h2><a href="🗂️프로젝트 주요 기능 정리">🗂️ 프로젝트 주요 기능 정리</a></h2>
+
+<h2><a href="https://www.figma.com/file/JLMrAOfyaE5uRBjhK04s0j/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84?type=design&node-id=455-4149&mode=design&t=7oiymfdH3VTnpK3F-0">🎨 와이어 프레임</a></h2>
