@@ -23,5 +23,5 @@
 <h2>📚 회고</h2>
 
 <ul>
-  <li><a href="[중간-회고](https://www.figma.com/file/3f6fSY0FLufUAJPbyjEuu2/KPT-%EB%AA%A8%EC%9D%8C?type=whiteboard&t=Lwf3zbRune5c58mg-0)">중간회고</a></li>
+  <li><a href="https://github.com/BoardSignal/Team-CivilWar-BoardSignal-FE/wiki/_new?wiki%5Bname%5D=_Sidebar">중간회고</a></li>
 </ul>
